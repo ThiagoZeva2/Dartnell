@@ -1,0 +1,12 @@
+firebase:
+  credentials_path: "C:/dartnell/secrets/serviceAccountKey.json"
+  project_id: "your-firebase-project-id"
+
+vector_store:
+  backend: "faiss"  # options: faiss, chroma
+  chunk_size: 750
+  overlap: 200
+  index_path: "C:/dartnell/index/embeddings.faiss"
+
+logging:
+  level: "INFO"
