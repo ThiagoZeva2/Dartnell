@@ -3,7 +3,7 @@ import firebase_admin
 from firebase_admin import credentials, firestore
 
 # Path to the service account key (adjust if stored elsewhere)
-key_path = os.path.join(os.path.dirname(__file__), "serviceAccountKey.json")
+key_path = os.path.join(os.path.dirname(__file__), "secrets", "serviceAccountKey.json")
 if not os.path.isfile(key_path):
     raise FileNotFoundError(f"Firebase service account key not found at {key_path}")
 

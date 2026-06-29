@@ -1,5 +1,5 @@
 firebase:
-  credentials_path: "C:/dartnell/secrets/serviceAccountKey.json"
+  credentials_path: "./secrets/serviceAccountKey.json"
   project_id: "your-firebase-project-id"
 
 vector_store:
